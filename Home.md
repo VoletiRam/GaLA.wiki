@@ -1,6 +1,6 @@
 # Recreate - A cultural recreation application in instituions/organisations
 
-
+![](![image](https://user-images.githubusercontent.com/90425341/135116117-4cd381db-4737-4553-b624-545f2f1f95d4.png))
 
 "Recreate" is a social and cultural application that brings people together. These recreational activities occur in every organization, but there is no centralized platform for bringing people together for cultural events. Because they are unaware of what is going on around them, the majority of individuals do not pay attention to these actions. There are also other more general social networking apps, such as Discord. However, no reminders or notifications are being sent by these apps to remind individuals to engage. There is also a significant lack of promotion of the activities that are taking on within a certain organization.
 
