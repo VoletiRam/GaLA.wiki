@@ -1,1 +1,1 @@
-# Habit Together - A cultural recreation application in instituions/organisations
+# Recreate - A cultural recreation application in instituions/organisations
