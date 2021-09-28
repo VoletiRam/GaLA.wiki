@@ -1,1 +1,2 @@
-App features and details here
+To address this issue, we're developing a user-friendly platform for recreational services that can be used by a variety of organizations and institutions. In addition, users are encouraged to participate in any activity that interests them. Adding a news section to raise awareness of current and upcoming events. People will be alerted here by sending notifications and synchronizing their calendars, which will increase their enthusiasm. We also discuss the activity' highlights and summary. For an organization, we also provide a marketplace where they may advertise their products, promotions, event tickets, and so on.
+
