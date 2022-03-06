@@ -6,4 +6,4 @@ Front-End: HTML5, CSS3, and React.​
 
 Middleware: Jquery and NodeJS.​
 
-Back-End: MongoDB/ AWS​
+Back-End: MongoDB/ AWS
